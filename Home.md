@@ -1,4 +1,4 @@
-Welcome to the ForEcolZappers private wiki!
+Welcome to the ForEcolZappers public wiki!
 
 The wiki is designed for anyone present of past members of the Coomes/Tanentzap/Pellegrini research groups to edit and share information with others.
 
