@@ -1,0 +1,1 @@
+https://www.infoworld.com/article/3219795/what-is-sql-the-first-language-of-data-analysis.html
