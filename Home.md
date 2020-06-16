@@ -8,7 +8,7 @@ For a brief introduction to GitHub wikis, [see here](https://help.github.com/en/
 
 ### Topics
 
-* [**Version Control, Sharing and Collaborating with Git and Github**](https://github.com/ForEcolZappers/PublicWiki/wiki/Version-Control,-Sharing-and-Collaborating-with-Git-and-Github). Git is a useful tool fro tracking files, archiving versions and sharing and collaborating.
+* [**Version Control, Sharing and Collaborating with Git and Github**](https://github.com/ForEcolZappers/PublicWiki/wiki/Version-Control,-Sharing-and-Collaborating-with-Git-and-Github). Git is a useful version control software tool for tracking files, archiving versions and sharing and collaborating.
 
 
 
