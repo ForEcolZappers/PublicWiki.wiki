@@ -6,8 +6,6 @@ For a brief introduction to GitHub wikis, [see here](https://help.github.com/en/
 
 "Many ideas grow better when transplanted into another mind than the one where they sprang up."                    – Oliver Wendell Holmes
 
-# Topics
-
 ### Topics
 
 * **git** a version control software used to track and archive changes to files, very useful for managing research code and then sharing on servers. We had a [short class](https://github.com/ForEcolZappers/PublicWiki/tree/master/Git) on how the basics of git and how to use it to track and publish code for an individual and may have a future session on collaboration and advanced topics in git in the future.
