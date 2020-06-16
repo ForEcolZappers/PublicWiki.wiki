@@ -12,7 +12,7 @@ For a brief introduction to GitHub wikis, [see here](https://help.github.com/en/
 
 * [**Remote Sensing Resources**](https://github.com/ForEcolZappers/PublicWiki/wiki/Remote-Sensing-Resources). A collection of resources our members have found helpful when looking at remote sensing data.
 
-* [**SQL and Databases**](https://github.com/ForEcolZappers/PublicWiki/wiki/SQL-and-Databasess). Databasing can drastically improve efficiency of analyses and storage.
+* [**SQL and Databases**](https://github.com/ForEcolZappers/PublicWiki/wiki/SQL-and-Databases). Databasing can drastically improve efficiency of analyses and storage.
 
 * [**Version Control, Sharing and Collaborating with Git and Github**](https://github.com/ForEcolZappers/PublicWiki/wiki/Version-Control,-Sharing-and-Collaborating-with-Git-and-Github). Git is a useful version control software tool for tracking files, archiving versions and sharing and collaborating.
 
