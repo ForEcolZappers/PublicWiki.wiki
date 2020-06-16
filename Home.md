@@ -6,7 +6,7 @@ For a brief introduction to GitHub wikis, [see here](https://help.github.com/en/
 
 "Many ideas grow better when transplanted into another mind than the one where they sprang up."                    – Oliver Wendell Holmes
 
-## Code for Group Publications
+# Code for Group Publications
 
 * [3D Segmentation of Trees Through a Flexible Multiclass Graph Cut Algorithm](https://doi.org/10.1109/TGRS.2019.2940146), Williams et al. (2019) IEEE TGRS [github repo](https://github.com/jonvw28/MCGC)
 * [SLIC-UAV: A Method for monitoring recovery in tropical restoration projects through identification of signature species using UAVs](https://arxiv.org/abs/2006.06624), Williams et al. (2020) arXiv preprint [github repo](https://github.com/jonvw28/SLICUAV)
