@@ -1,4 +1,5 @@
 # USERFUL RESOURCES
+* [Overview of git concepts](https://medium.com/faun/beginners-guide-to-version-control-using-git-and-github-8bf44b421140)
 * [Git Cheat Sheet (CLI)](https://services.github.com/resources/cheatsheets/)
 * [Visualizing Git Concepts with D3](https://onlywei.github.io/explain-git-with-d3/)
 * [Collaborative Development Models/Workflows](https://help.github.com/articles/about-collaborative-development-models/)
