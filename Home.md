@@ -5,3 +5,8 @@ The wiki is designed for any present or past members of the Coomes/Tanentzap/Pel
 For a brief introduction to GitHub wikis, [see here](https://help.github.com/en/github/building-a-strong-community/about-wikis). For a tutorial on how to add pages, [see here](https://help.github.com/en/enterprise/2.13/user/articles/adding-or-editing-wiki-pages). For an intro to using markdown in GitHub, [see here](https://guides.github.com/features/mastering-markdown/) ([or here](https://www.markdownguide.org/) for the raw markdown).
 
 "Many ideas grow better when transplanted into another mind than the one where they sprang up."                    – Oliver Wendell Holmes
+
+## Code for Group Publications
+
+* [3D Segmentation of Trees Through a Flexible Multiclass Graph Cut Algorithm](https://doi.org/10.1109/TGRS.2019.2940146), Williams et al. (2019) IEEE TGRS [github repo](https://github.com/jonvw28/MCGC)
+* [SLIC-UAV: A Method for monitoring recovery in tropical restoration projects through identification of signature species using UAVs](https://arxiv.org/abs/2006.06624), Williams et al. (2020) arXiv preprint [github repo](https://github.com/jonvw28/SLICUAV)
