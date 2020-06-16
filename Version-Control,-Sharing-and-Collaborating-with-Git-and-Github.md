@@ -12,23 +12,33 @@ Author: Jon Williams
 jonvw28@gmail.com
 16/06/2020
 
-### USERFUL RESOURCES
+## Useful Resources
+
+### Reference Material
 * [Overview of git concepts](https://medium.com/faun/beginners-guide-to-version-control-using-git-and-github-8bf44b421140)
 * [Git Cheat Sheet (CLI)](https://services.github.com/resources/cheatsheets/)
-* [Visualizing Git Concepts with D3](https://onlywei.github.io/explain-git-with-d3/)
-* [Collaborative Development Models/Workflows](https://help.github.com/articles/about-collaborative-development-models/)
-* [SWC’s Version Control with Git Lesson (CLI)](https://swcarpentry.github.io/git-novice/)
-* [Mozilla Science Working Open Workshop (WOW) lesson GitHub for Collaborating on Open Projects](https://mozillascience.github.io/working-open-workshop/github_for_collaboration/)
 * [The Pro Git Book](https://git-scm.com/book/en/v2)
+
+### Tutorials
+* [Getting Started](https://www.atlassian.com/git/tutorials/setting-up-a-repository)
+* [Visualizing Git Concepts with D3](https://onlywei.github.io/explain-git-with-d3/)
+* [SWC’s Version Control with Git Lesson (CLI)](https://swcarpentry.github.io/git-novice/)
 * [CRUK intro to Github Workshop](https://kirstiejane.github.io/friendly-github-intro/)
+* [Index of All Atlassian Tutorials](https://www.atlassian.com/git/tutorials)
 * [Github Reading and Practice](https://try.github.io/)
 * [Code Academy Git Course (~2hr)](https://www.codecademy.com/learn/learn-git)
 * [UIS Day Course in Git (free)](https://training.cam.ac.uk/ucs/event/1948859)
-* [Github Education Pack (Free)](https://education.github.com/)
-* [Learn Git Branching (More Advanced)](https://learngitbranching.js.org/)
 
-### Atlassian has several good tutorials on Git:
-* [Index of All Tutuorials](https://www.atlassian.com/git/tutorials)
-* [Getting Started](https://www.atlassian.com/git/tutorials/setting-up-a-repository)
+### Collaboration with git
+* [Collaborative Development Models/Workflows](https://help.github.com/articles/about-collaborative-development-models/)
+* [Mozilla Science Working Open Workshop (WOW) lesson GitHub for Collaborating on Open Projects](https://mozillascience.github.io/working-open-workshop/github_for_collaboration/)
+* [Learn Git Branching (More Advanced)](https://learngitbranching.js.org/)
 * [Collaborating](https://www.atlassian.com/git/tutorials/syncing)
 * [Git Workflows](https://www.atlassian.com/git/tutorials/comparing-workflows)
+
+### Get github pro for free (and other resourcs)
+* [Github Education Pack (Free)](https://education.github.com/)
+
+
+
+
