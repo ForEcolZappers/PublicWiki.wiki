@@ -7,6 +7,7 @@ For a brief introduction to GitHub wikis, [see here](https://help.github.com/en/
 "Many ideas grow better when transplanted into another mind than the one where they sprang up."                    – Oliver Wendell Holmes
 
 ### Topics
+* [**markdown**](https://github.com/ForEcolZappers/PublicWiki/wiki/Markdown). A useful and easy to pick up way to produce nicely formatted documents from plain text files
 
 * [**Version Control, Sharing and Collaborating with Git and Github**](https://github.com/ForEcolZappers/PublicWiki/wiki/Version-Control,-Sharing-and-Collaborating-with-Git-and-Github). Git is a useful version control software tool for tracking files, archiving versions and sharing and collaborating.
 
