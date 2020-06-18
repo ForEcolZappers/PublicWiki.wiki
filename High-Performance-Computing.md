@@ -6,10 +6,10 @@ Getting started on Jasmin:
 
 1. Start opening a Jasmin account [here](https://accounts.jasmin.ac.uk/)
 2. Create an ssh key following steps [here](https://help.jasmin.ac.uk/article/185-generate-ssh-key-pair) (PS: they suggest to use Mobaxtrem to do it, I highly recommend using the Ubuntu app instead if you have windows 10)
-3. Now you can finish your Jasmin registeration by putting the ssh key when asked.
+3. Now you can finish your Jasmin registration by putting the ssh key when asked.
 4. Go to your Jasmin account services and  request [Login Services](https://help.jasmin.ac.uk/article/161-get-login-account)
-5. Request access to forecol in Group_workspace
-6. Request access to nerctools in Additional services is you have a grant with NERC
+5. Request access to `forecol` in Group Workspaces
+6. Request access to `nerctools` in Additional services (if you are NERC funded)
 7. Set-up bbcp for datatransfer because it's the easiest: to do go to your ubuntu shell and install git, and do `git clone http://www.slac.stanford.edu/~abh/bbcp/bbcp.git`
 8. Follow these [instructions](https://help.jasmin.ac.uk/article/3824-data-transfer-tools-bbcp)  if you want to load or download data from Jasmin
 9. To submit a job to a queue follow these [instructions](https://help.jasmin.ac.uk/article/113-submit-jobs)
@@ -19,6 +19,8 @@ To check the status of your job: `bjobs`
 
 ## Cambridge Service for Data-Driven Discovery (CSD3)
 
-The Uni cluster
+[The Uni cluster](https://www.hpc.cam.ac.uk/high-performance-computing)
 
 ## Plant Sciences cluster
+
+Request access from [Richard Fieldsend](rf343@cam.ac.uk)
