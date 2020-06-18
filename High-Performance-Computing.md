@@ -13,7 +13,7 @@ Getting started on Jasmin:
 7. Set-up bbcp for datatransfer because it's the easiest: to do go to your ubuntu shell and install git, and do `git clone http://www.slac.stanford.edu/~abh/bbcp/bbcp.git`
 8. Follow these [instructions](https://help.jasmin.ac.uk/article/3824-data-transfer-tools-bbcp)  if you want to load or download data from Jasmin
 9. To submit a job to a queue follow these [instructions](https://help.jasmin.ac.uk/article/113-submit-jobs)
-In short you have to start with bsub -q test (each queue has a limited time access to a number of servers, when you first request access you’re usually given access to the test queue in which you can test your scripts - check queue info [here] (https://help.jasmin.ac.uk/article/274-lotus-queues))
+In short you have to start with bsub -q test (each queue has a limited time access to a number of servers, when you first request access you’re usually given access to the test queue in which you can test your scripts - check queue info [here] (https://help.jasmin.ac.uk/article/274-lotus-queues) )
 To check the status of your job: `bjobs`
 
 
