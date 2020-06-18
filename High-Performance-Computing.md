@@ -1,4 +1,6 @@
-# Jasmin
+#Servers
+
+## Jasmin
 
 Getting started on Jasmin:
 
@@ -15,8 +17,8 @@ In short you have to start with bsub -q test (each queue has a limited time acce
 To check the status of your job: `bjobs`
 
 
-# Cambridge Service for Data-Driven Discovery (CSD3)
+## Cambridge Service for Data-Driven Discovery (CSD3)
 
 The Uni cluster
 
-# Plant Sciences cluster
+## Plant Sciences cluster
