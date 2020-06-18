@@ -2,7 +2,18 @@
 
 ## Jasmin
 
-Getting started on Jasmin:
+### What is Jasmin?
+
+The JASMIN facility is a "super-data-cluster" which delivers infrastructure for data analysis.
+
+JASMIN provides four basic services to its community:
+
+* Storage (including disk and tape)
+* Batch Computing,
+* Hosted Computing
+* Cloud Computing
+
+### Getting started on Jasmin:
 
 1. Start opening a Jasmin account [here](https://accounts.jasmin.ac.uk/)
 2. Create an ssh key following steps [here](https://help.jasmin.ac.uk/article/185-generate-ssh-key-pair) (PS: they suggest to use Mobaxtrem to do it, I highly recommend using the Ubuntu app instead if you have windows 10)
