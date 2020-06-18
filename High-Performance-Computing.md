@@ -23,4 +23,4 @@ To check the status of your job: `bjobs`
 
 ## Plant Sciences cluster
 
-Request access from [Richard Fieldsend](rf343@cam.ac.uk)
+Request access from [Richard Fieldsend](mailto:rf343@cam.ac.uk)
