@@ -4,14 +4,7 @@
 
 ### What is Jasmin?
 
-The JASMIN facility is a "super-data-cluster" which delivers infrastructure for data analysis.
-
-JASMIN provides four basic services to its community:
-
-* Storage (including disk and tape)
-* Batch Computing,
-* Hosted Computing
-* Cloud Computing
+The JASMIN facility is a "super-data-cluster" which delivers infrastructure for data analysis. It is available to NERC funded researchers. Non-NERC funded access applications may be possible, subject to available capacity.
 
 ### Getting started on Jasmin:
 
