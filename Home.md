@@ -4,7 +4,7 @@ The wiki is designed for any present or past members of the Coomes/Tanentzap/Pel
 
 "Many ideas grow better when transplanted into another mind than the one where they sprang up."                    – Oliver Wendell Holmes
 
-### Topics
+## Topics
 
 * [**Markdown**](https://github.com/ForEcolZappers/PublicWiki/wiki/Markdown). A useful and easy to pick up way to produce nicely formatted documents from plain text files
 
@@ -14,11 +14,13 @@ The wiki is designed for any present or past members of the Coomes/Tanentzap/Pel
 
 * [**Version Control, Sharing and Collaborating with Git and Github**](https://github.com/ForEcolZappers/PublicWiki/wiki/Version-Control,-Sharing-and-Collaborating-with-Git-and-Github). Git is a useful version control software tool for tracking files, archiving versions and sharing and collaborating.
 
-
-
-### Code for Group Publications
+## Code for Group Publications
 
 * [3D Segmentation of Trees Through a Flexible Multiclass Graph Cut Algorithm](https://doi.org/10.1109/TGRS.2019.2940146), Williams et al. (2019) IEEE TGRS [github repo](https://github.com/jonvw28/MCGC)
 * [SLIC-UAV: A Method for monitoring recovery in tropical restoration projects through identification of signature species using UAVs](https://arxiv.org/abs/2006.06624), Williams et al. (2020) arXiv preprint [github repo](https://github.com/jonvw28/SLICUAV)
 
 For a brief introduction to GitHub wikis, [see here](https://help.github.com/en/github/building-a-strong-community/about-wikis). For a tutorial on how to add pages, [see here](https://help.github.com/en/enterprise/2.13/user/articles/adding-or-editing-wiki-pages). For an intro to using markdown in GitHub, [see here](https://guides.github.com/features/mastering-markdown/) ([or here](https://www.markdownguide.org/) for the raw markdown).
+
+## Resources on gdrive
+
+Access can be requested for the [drive](https://drive.google.com/drive/u/2/folders/0AK5e6gxhc6K9Uk9PVA) with shared group resources.
