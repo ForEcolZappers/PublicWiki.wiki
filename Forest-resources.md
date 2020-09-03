@@ -4,4 +4,5 @@
 ## Tree crown segmentation
 ### Papers
 [Lidar detection of individual tree size in tropical forests](https://www.sciencedirect.com/science/article/pii/S0034425716302292) António Ferraz, Sassan Saatchi, Clément Mallet, Victoria Meyer. Remote Sensing of Environment. 2016.
+
 [Applications of Individual Tree Detection (ITD)](https://www.mdpi.com/journal/remotesensing/special_issues/applications_individual_tree_detection) Remote Sensing (Special Issue)
