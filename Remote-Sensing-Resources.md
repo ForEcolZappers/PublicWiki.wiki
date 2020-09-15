@@ -1,5 +1,11 @@
 Compile list of remote sensing resources here
 
+# LiDAR
+
+## PDAL - Point Data Abstraction Library
+
+PDAL(https://pdal.io/) is a C++ BSD library for translating and manipulating point cloud data. It is very much like the GDAL library which handles raster and vector data.
+
 ## GEDI resources
 
 Python tutorials:
