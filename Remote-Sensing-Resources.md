@@ -8,6 +8,10 @@ Compile list of remote sensing resources here
 
 ## GEDI resources
 
+Global Ecosystem Dynamics Investigation is a NASA mission to measure how deforestation has contributed to atmospheric CO₂ concentrations. A full-waveform LIDAR was attached to the International Space Station to provide the first global, high-resolution observations of forest vertical structure.
+
+[The Global Ecosystem Dynamics Investigation: High-resolution laser ranging of the Earth’s forests and topography](https://www.sciencedirect.com/science/article/pii/S2666017220300018)
+
 Python tutorials:
 https://git.earthdata.nasa.gov/projects/LPDUR/repos/gedi-tutorials/browse
 
