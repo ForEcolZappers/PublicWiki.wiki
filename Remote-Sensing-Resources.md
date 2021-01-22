@@ -4,7 +4,7 @@ Compile list of remote sensing resources here
 
 ## R Packages
 
-[lidR](https://github.com/Jean-Romain/lidR) 
+[lidR](https://github.com/Jean-Romain/lidR) : R package for airborne LiDAR data manipulation and visualization for forestry applications
 
 ## LAStools
 
