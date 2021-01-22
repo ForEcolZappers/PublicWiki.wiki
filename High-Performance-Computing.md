@@ -28,4 +28,6 @@ Note that **SLURM** will be the officially supported batch scheduler on JASMIN f
 
 ## Plant Sciences cluster
 
-Request access from [Richard Fieldsend](mailto:rf343@cam.ac.uk)
+Request access from [Plant Sciences Computing](mailto:computing@plantsci.cam.ac.uk)
+
+
