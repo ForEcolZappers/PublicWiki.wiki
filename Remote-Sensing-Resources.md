@@ -8,6 +8,8 @@ Compile list of remote sensing resources here
 
 ## LAStools
 
+A set of efficient tools for working with point cloud data. The group has a licence available to group memebers upon request.
+
 [LAStools](https://rapidlasso.com/lastools/)
 
 [creating canopy height model](https://rapidlasso.com/2014/11/04/rasterizing-perfect-canopy-height-models-from-lidar/)
