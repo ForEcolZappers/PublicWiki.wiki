@@ -1,12 +1,22 @@
-# Resources
+# Software
+
+Software for dealing with lidar point clouds
+
+## Point cloud viewers
+
+[CloudCompare](https://www.danielgm.net/cc/) : A simple, intuitive tool for viewing point clouds. It has some basic data processing capabilities.
 
 ## R Packages
 
 [lidR](https://github.com/Jean-Romain/lidR) : R package for airborne LiDAR data manipulation and visualization for forestry applications
 
+## Python
+
+[Laspy](https://pypi.org/project/laspy/) : Python library for reading, modifying and creating LAS LiDAR files.
+
 ## LAStools
 
-A set of efficient tools for working with point cloud data. The group has a licence available to group memebers upon request.
+[LAStools](https://rapidlasso.com/lastools/) is a set of efficient tools (.exe) for working with point cloud data. The group has a license available to group members upon request.
 
 [LAStools](https://rapidlasso.com/lastools/)
 
@@ -18,7 +28,7 @@ A set of efficient tools for working with point cloud data. The group has a lice
 
 [PDAL](https://pdal.io/) is a C++ BSD library for translating and manipulating point cloud data. It is very much like the GDAL library which handles raster and vector data.
 
-## GEDI resources
+# GEDI
 
 Global Ecosystem Dynamics Investigation is a NASA mission to measure how deforestation has contributed to atmospheric CO₂ concentrations. A full-waveform LIDAR was attached to the International Space Station to provide the first global, high-resolution observations of forest vertical structure.
 
