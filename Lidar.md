@@ -18,9 +18,7 @@ Software for dealing with lidar point clouds
 
 [LAStools](https://rapidlasso.com/lastools/) is a set of efficient tools (.exe) for working with point cloud data. The group has a license available to group members upon request.
 
-[LAStools](https://rapidlasso.com/lastools/)
-
-[creating canopy height model](https://rapidlasso.com/2014/11/04/rasterizing-perfect-canopy-height-models-from-lidar/)
+[Creating canopy height model](https://rapidlasso.com/2014/11/04/rasterizing-perfect-canopy-height-models-from-lidar/)
 
 Tom Swinfield has developed r code for pitfree canopy height model implementation described [here](https://rapidlasso.com/2014/11/04/rasterizing-perfect-canopy-height-models-from-lidar/) - some versions of it are on the [group github](https://github.com/ForEcolZappers/PublicWiki/tree/master/lidar_scripts)
 The more interesting tools for processing
