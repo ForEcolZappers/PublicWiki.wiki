@@ -22,6 +22,53 @@ Software for dealing with lidar point clouds
 
 [creating canopy height model](https://rapidlasso.com/2014/11/04/rasterizing-perfect-canopy-height-models-from-lidar/)
 
+Tom Swinfield has developed r code for pitfree canopy height model implementation described [here](https://rapidlasso.com/2014/11/04/rasterizing-perfect-canopy-height-models-from-lidar/) - some versions of it are on the [group github](https://github.com/ForEcolZappers/PublicWiki/tree/master/lidar_scripts)
+The more interesting tools for processing
+lasview.exe and README is essentially a point cloud viewer.
+lasground.exe and README and README
+lasheight.exe and README.txt
+lasclassify.exe and README
+lascanopy.exe and README
+lasoverlap.exe and README
+lastrack.exe and README
+lasgrid.exe and README
+lascopy.exe and README
+lasvoxel.exe and README
+las2tin.exe and README
+las2dem.exe and README
+blast2dem.exe and README and video
+las2iso.exe and README
+blast2iso.exe and README
+lastile.exe and README
+lasoverage.exe and README
+
+The more basic organisational tools:
+lassort.exe and README
+lasclip.exe and README
+lasinfo.exe and README
+lasdistance.exe and README
+lasvalidate.exe and README
+lasindex.exe and README and video
+lasthin.exe and README
+lasnoise.exe and README
+las2las.exe and README
+lasboundary.exe and README
+lasduplicate.exe and README
+lasmerge.exe and README.txt
+lassplit.exe and README.txt
+lasreturn.exe and README.txt
+lasprecision.exe and README
+laspublish.exe and README
+las2shp.exe and README
+shp2las.exe and README
+laszip.exe and README and paper and video
+las2txt.exe and README
+txt2las.exe and README
+lascolor.exe and README
+lasoptimize.exe and README
+lascontrol.exe and README
+
+
 ## PDAL - Point Data Abstraction Library
 
 
