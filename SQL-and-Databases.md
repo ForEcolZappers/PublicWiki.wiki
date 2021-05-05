@@ -8,7 +8,7 @@ Spatial databases can be a valuable tool when working with big (geospatial) data
 
 It is possible to set up a spatial database with a [Conda](https://docs.conda.io/en/latest/) virtual environment:
 
-`
+```bash
 # create environment
 conda create --name myenv
 
@@ -32,6 +32,6 @@ createdb myinner_db
 psql -d $DB -c "CREATE EXTENSION postgis;"
 
 # then populate with tables etc.
-`
+```
 
 https://www.infoworld.com/article/3219795/what-is-sql-the-first-language-of-data-analysis.html
