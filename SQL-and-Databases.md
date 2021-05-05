@@ -19,14 +19,17 @@ conda activate myenv
 conda install -y -c conda-forge postgresql
 conda install -c conda-forge postgis
 
+# set a database name (can be anything)
+DB="gedi"
+
 # create a base database locally
-initdb -D mylocal_db
+initdb -D ${DB}_db
 
 # start the server modus/instance of postgres
-pg_ctl -D mylocal_db -l logfile start
+pg_ctl -D ${DB}_db -l logfile start
 
 # create inner db
-createdb myinner_db
+createdb $DB
 
 # enable the postgis extension
 psql -d $DB -c "CREATE EXTENSION postgis;"
