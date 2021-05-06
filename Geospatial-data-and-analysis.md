@@ -1,4 +1,4 @@
-##Resources for geospatial data and analysis
+## Resources for geospatial data and analysis
 
 [Awesome Geospatial](https://github.com/sacridini/Awesome-Geospatial) provides a comprehensive list of geospatial software and tools.
 
