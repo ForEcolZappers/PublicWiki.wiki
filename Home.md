@@ -2,7 +2,7 @@ Welcome to the ForEcolZappers public wiki!
 
 The wiki is designed for any present or past members of the Coomes/Tanentzap/Pellegrini research groups to edit and share information with others.
 
-Join the [ForEcolZappers Slack](forecolzappers.slack.com)
+Join the [ForEcolZappers Slack](https://forecolzappers.slack.com/)
 
 "Many ideas grow better when transplanted into another mind than the one where they sprang up."                    – Oliver Wendell Holmes
 
