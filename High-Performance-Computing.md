@@ -20,14 +20,13 @@ The JASMIN facility is a "super-data-cluster" which delivers infrastructure for 
 In short you have to start with bsub -q test (each queue has a limited time access to a number of servers, when you first request access you’re usually given access to the test queue in which you can test your scripts - check queue info [here] (https://help.jasmin.ac.uk/article/274-lotus-queues) )
 To check the status of your job: `bjobs`
 
-Note that **SLURM** will be the officially supported batch scheduler on JASMIN from the end of June.
 
 ## Cambridge Service for Data-Driven Discovery (CSD3)
 
 [The Uni cluster](https://www.hpc.cam.ac.uk/high-performance-computing)
 
-## Plant Sciences cluster
+## Plant Sciences (Hydrogen) cluster
 
 Request access from [Plant Sciences Computing](mailto:computing@plantsci.cam.ac.uk)
 
-
+[Cluster FAQ](https://wiki.cam.ac.uk/plantsci-bioinfo/Cluster_FAQ)
