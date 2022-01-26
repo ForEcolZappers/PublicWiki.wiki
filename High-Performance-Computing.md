@@ -15,10 +15,8 @@ The JASMIN facility is a "super-data-cluster" which delivers infrastructure for 
 5. Request access to `forecol` in Group Workspaces
 6. Request access to `nerctools` in Additional services (if you are NERC funded)
 7. Set-up bbcp for datatransfer because it's the easiest: to do go to your ubuntu shell and install git, and do `git clone http://www.slac.stanford.edu/~abh/bbcp/bbcp.git`
-8. Follow these [instructions](https://help.jasmin.ac.uk/article/3824-data-transfer-tools-bbcp)  if you want to load or download data from Jasmin
+8. Follow these [instructions](https://help.jasmin.ac.uk/article/3810-data-transfer-tools-rsync-scp-sftp) to load data to or download data from Jasmin
 9. To submit a job to a queue follow these [instructions](https://help.jasmin.ac.uk/article/113-submit-jobs)
-In short you have to start with bsub -q test (each queue has a limited time access to a number of servers, when you first request access you’re usually given access to the test queue in which you can test your scripts - check queue info [here] (https://help.jasmin.ac.uk/article/274-lotus-queues) )
-To check the status of your job: `bjobs`
 
 ### Group workspace `forecol`
 
