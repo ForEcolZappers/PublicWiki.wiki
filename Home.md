@@ -6,6 +6,16 @@ Join the [**ForEcolZappers Slack channel**](https://forecolzappers.slack.com/)
 
 "Many ideas grow better when transplanted into another mind than the one where they sprang up."                    – Oliver Wendell Holmes
 
+## Tutorial
+
+### Request membership
+
+If you would like add contents to the first request membership to the group.
+
+### Adding content
+
+At the top left of this page you should be able to see "Edit" and "New page" buttons. 
+
 ## Topics
 
 * [**Markdown**](https://github.com/ForEcolZappers/PublicWiki/wiki/Markdown). A useful and easy to pick up way to produce nicely formatted documents from plain text files
